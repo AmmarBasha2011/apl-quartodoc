@@ -2,7 +2,7 @@
   "name": "quartodoc",
   "package": "quartodoc",
   "version": "1.0.0",
-  "title": "مكتبة quartodoc — مكتبة quartodoc للغة APL للغة APL",
+  "title": "مكتبة quartodoc للغة APL",
   "description": "مكتبة quartodoc للغة APL. كلمات عربية للغة APL تلف حزمة quartodoc.",
   "entry": "quartodoc_funcs.py",
   "license": "PSF-2.0",
